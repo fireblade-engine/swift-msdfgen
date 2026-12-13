@@ -1,0 +1,4 @@
+module CMSDFGen [system] {
+    header "msdfgen/msdfgen_bridge.h"
+    export *
+}
