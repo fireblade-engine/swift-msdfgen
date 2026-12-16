@@ -20,7 +20,7 @@ let package = Package(
     platforms: platforms.isEmpty ? nil : platforms, // SwiftPM rejects an empty list
     products: [.library(name: "MSDFGen", targets: ["MSDFGen"])],
     dependencies: [
-        .package(url: "https://github.com/fireblade-engine/swift-freetype.git", exact: "2.15.1")
+        .package(url: "https://github.com/fireblade-engine/swift-freetype.git", exact: "2.15.2")
     ],
     targets: binaries + [
         .target(
